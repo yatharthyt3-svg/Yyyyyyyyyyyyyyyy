@@ -1,0 +1,6 @@
+{
+  "name": "Apex Gym & Fitness",
+  "description": "A high-performance gym and fitness club website with interactive class schedules, membership tiers, trainer showcases, BMI & workout calculators, and booking flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
