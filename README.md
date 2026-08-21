@@ -16,18 +16,15 @@ If your site shows a blank or white screen on GitHub Pages, it is because GitHub
 
 ---
 
-### Option 2: Manual Local Build & Branch Deployment
+### Option 2: 1-Step Command Deployment (`npm run deploy`)
 
-1. Install dependencies and build locally:
+If you prefer building and pushing directly from your terminal:
+1. Run:
    ```bash
-   npm install
-   npm run build
+   npm run deploy
    ```
-2. Deploy the generated `dist` folder to your `gh-pages` branch:
-   ```bash
-   npx gh-pages -d dist
-   ```
-3. In **Settings > Pages**, select the `gh-pages` branch as the source.
+   *(This automatically builds the project and publishes the `dist` folder to your `gh-pages` branch).*
+2. In GitHub, go to **Settings > Pages**, select **Source: Deploy from a branch**, and choose **Branch: `gh-pages` / (root)**.
 
 ---
 
